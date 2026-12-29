@@ -116,7 +116,3 @@ Khi có bản mới, các bé sẽ tự báo. Bấm một cái là cập nhật,
 <p align="center">
   <a href="https://github.com/Liufei-w/Pawpalings-releases/releases">Xem có gì mới qua từng bản</a>
 </p>
-
-<p align="center">
-  <sub>Ý tưởng ban đầu từ video "Cat cursor" của <a href="https://x.com/bitan_builds/status/2136065279038029899">@bitan_builds</a>.</sub>
-</p>
