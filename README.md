@@ -108,7 +108,7 @@ Khi có bản mới, các bé sẽ tự báo. Bấm một cái là cập nhật,
 
 - **Không vướng.** Lúc theo chuột, bạn bấm xuyên qua bé như thường. Mở game, xem phim hay trình chiếu toàn màn hình thì bé tự trốn, xong lại ra.
 - **Nhẹ máy.** Bé ngủ say thì app vẽ thưa lại, bé trốn thì app ngừng vẽ hẳn. Mặc định là 60 hình mỗi giây, muốn nhẹ hơn thì chọn 45, 30 hoặc 20 trong Cài đặt.
-- **Riêng tư.** Để gõ theo bạn, app chỉ biết vừa có một phím được nhấn, không đọc đó là phím nào. Để leo lên cửa sổ, app chỉ đọc vị trí và kích thước, không đọc tiêu đề hay nội dung. App lên mạng để tải phông chữ và xem có bản mới không, không gửi đi thông tin gì của bạn.
+- **Riêng tư.** Để gõ theo bạn, app chỉ biết vừa có một phím được nhấn, không đọc đó là phím nào. Để leo lên cửa sổ, app chỉ đọc vị trí và kích thước, không đọc tiêu đề hay nội dung. App lên mạng để tải phông chữ và xem có bản mới không, không gửi đi thông tin gì của bạn. Chỉ khi bạn tự viết góp ý trong Cài đặt rồi bấm Gửi thì tin đó mới được gửi đi.
 - **Hai thứ tiếng.** Tiếng Việt và tiếng Anh, đổi lúc nào cũng được.
 
 ---
