@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  Muốn chơi thử với các bé trước? Ghé <a href="https://pawpalings.pages.dev/"><b>pawpalings.pages.dev</b></a> nha.
+</p>
+
+<p align="center">
   <a href="#ở-nhà-chăm-các-bé">Ở nhà</a> ·
   <a href="#ra-ngoài-làm-việc-cùng-bạn">Ra ngoài</a> ·
   <a href="#làm-quen-với-các-bé">Các bé</a> ·
